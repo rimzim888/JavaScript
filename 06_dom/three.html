@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> DOM </title>
+</head>
+<body style="background-color: #212121; color: #fff;">
+    
+</body>
+<script>
+    const div = document.createElement('div')
+     console.log(div);
+     div.className = "main"
+     div.id = Math.round(Math.random() * 10 + 1)
+     div.setAttribute("title", "generated title")
+     div.style.backgroundColor = "green"
+     div.style.padding = "12px"
+    // div.innerText = "Chai aur code" // overwrites on the existing while set creates new val
+     const addText = document.createTextNode("Chai aur code")
+     div.appendChild(addText)
+
+     // appendChild() adds something inside an existing HTML element.
+
+     document.body.appendChild(div) // document.body refers to the webpage's body. Adds an element to the webpage body
+
+
+    // The script tag is used to write or connect JavaScript code to your HTML page.
+</script>
+</html>
