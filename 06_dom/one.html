@@ -1,0 +1,238 @@
+<!--
+DOM stands for Document Object Model.
+DOM is the way the browser represents your HTML document so that JavaScript can access and modify its elements.
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    
+    <title>DOM learning</title>
+
+    <style>
+        .bg-black{
+            background-color: black;
+            color: antiquewhite;
+        }
+    </style>
+</head>
+<body class="bg-black">
+    <div >
+     <h1 id="title" class="heading">DOM learning js <span style="display: none;">test text</span></h1>
+       <h2>Lorem ipsum dolor sit.</h2>
+       <h2>Lorem ipsum dolor sit.</h2>
+       <h2>Lorem ipsum dolor sit.</h2>
+     <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Accusamus, praesentium?</p>
+     <input type="password" name="" id="">
+
+        <ul>
+            <li class="list-item">one</li>
+            <li class="list-item">two</li>
+            <li class="list-item">three</li>
+            <li class="list-item">four</li>
+        </ul>
+     
+   
+    </div>
+</body>
+</html>
+
+
+<!--
+console.log(document); 
+document is a JavaScript object that represents your webpage's HTML document.
+
+
+document.getElementById('title') // Selects the HTML element whose ID is title.
+<h1 id=​"title" class=​"heading">​…​</h1>​ 
+
+
+document.getElementById('title').id
+'title'
+
+
+document.getElementById('title').class
+undefined
+
+
+document.getElementById('title').className
+'heading'
+
+
+document.getElementById('title').getAttribute('id')
+'title'
+
+
+document.getElementById('title').getAttribute('class')
+'heading'
+
+
+document.getElementById('title').setAttribute('class', 'test')
+undefined // but gets changed in the element; overwrites
+document.getElementById('title').setAttribute('class', 'test heading')
+
+
+const title = document.getElementById('title')
+title
+<h1 id=​"title" class=​"test heading">​…​</h1>​
+
+title.style.backgroundColor = 'yellow'
+'yellow'
+
+
+title.style.padding = "15 px"
+'15 px'
+
+
+title.style.borderRadius = "15 px"
+'15 px'
+
+
+title.textContent
+'DOM learning js test text'
+
+
+title.innerHTML  // HTML + Text
+'DOM learning js <span style="display: none;">test text</span>'
+
+
+title.textContent // complete content All Text
+'DOM learning js test text'
+
+
+
+title.innerText // text that is only visible
+'DOM learning js'
+
+
+document.getElementsByClassName('heading')
+HTMLCollection [h1#title.test.heading, title: h1#title.test.heading]
+0
+: 
+h1#title.test.heading
+title
+: 
+h1#title.test.heading
+length
+: 
+1
+[[Prototype]]
+: 
+HTMLCollection
+
+
+
+//document.querySelector() selects only the FIRST element that matches the given CSS selector.
+
+document.querySelector('h2')
+<h2>​Lorem ipsum dolor sit.​</h2>​
+
+
+document.querySelector('#title') //# is used for ID.
+<h1 id=​"title" class=​"test heading" style=​"background-color:​ yellow;​">​…​</h1>​
+
+
+//. is used for class.
+document.querySelector('.heading')
+<h1 id=​"title" class=​"test heading" style=​"background-color:​ yellow;​">​…​</h1>​
+
+
+document.querySelector('input[type="password"]')
+<input type=​"password" name id>​
+
+
+document.querySelector('ul')
+<ul>​…​</ul>​
+
+
+const myul = document.querySelector('ul')
+
+
+
+myul.querySelector('li')
+<li class=​"list-item">​…​</li>​
+
+
+const turnGreen = myul.querySelector('li')
+undefined
+
+
+turnGreen.style.backgroundColor = "green"
+'green'
+
+
+turnGreen.style.padding = "10px"
+'10px'
+
+
+turnGreen.innerText
+'one'
+
+
+turnGreen.innerText = "mon"
+'mon'
+
+
+document.querySelectorAll('li')
+NodeList(4) [li.list-item, li.list-item, li.list-item, li.list-item]
+
+
+const tempLiList = document.querySelectorAll('li')
+undefined
+
+
+tempLiList
+NodeList(4) [li.list-item, li.list-item, li.list-item, li.list-item]
+
+
+
+const myArr = [1,2,3,4]
+undefined // nodelist is not pure array
+
+
+tempLiList[0].style.color = 'green'
+'green'
+
+
+const myH1 = document.querySelectorAll('h1')
+undefined // undefined appears because you're declaring a variable. The declaration itself doesn't return a value.
+
+myH1
+NodeList [h1#title.test.heading]
+
+myH1[0].style.color = 'pink'
+'pink'
+// querySelectorAll() returns a NodeList (a collection of elements), not a single HTML element. myH1.style.color = 'pink' not this Because the NodeList itself doesn't have a style property. Individual HTML elements have that property.
+
+
+
+tempLiList.forEach(function (l){ l.style.backgroundColor = 'green'})
+// Returns a NodeList → Supports forEach().
+
+
+const tempClasslist = document.getElementsByClassName('list-item')
+undefined
+
+tempClasslist
+HTMLCollection(4) [li.list-item, li.list-item, li.list-item, li.list-item]
+
+tempClasslist.forEach // Because getElementsByClassName() returns an HTMLCollection, and HTMLCollection does not have the forEach() method.
+
+Array.from(tempClasslist)
+(4) [li.list-item, li.list-item, li.list-item, li.list-item]
+// Array.from() converts an iterable or array-like object into an actual Array. Now you can use array methods like forEach(), map(), etc.
+
+
+
+const myConvertedArray = Array.from(tempClasslist)
+undefined
+
+
+myConvertedArray.forEach(function(li){li.style.color = 'orange'})
+undefined
+
+
+
+-->
+
