@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM</title>
+</head>
+<body style="background-color: black; color: aliceblue;">
+    <ul class="language">javascript</ul>
+</body>
+<script>
+    function addLanguage(langName) {
+      const li = document.createElement('li'); // We used li because we wanted to create a list item inside our existing ul (unordered list).
+      li.innerHTML = `${langName}` // innerHTML → Used to get or change the HTML content inside an element. // <li>python</li>
+      document.querySelector('.language'). //This searches the HTML document and selects the first element having the class language.
+      appendChild(li) // appendChild() adds an element inside another element, at the end of its existing children.
+
+      // document.querySelector('.language').appendChild(li); // Find the ul with class language and put our newly created li inside it.
+    }
+    addLanguage("python")
+    addLanguage("typescript")
+
+
+
+
+    function addOptiLanguage(langName){ 
+         const li = document.createElement('li'); // <li></li>
+        li.appendChild(document.createTextNode(langName)) // document.createTextNode(langName) creates a text node containing the value of langName.appendChild() puts that text node inside our li. <li>golang</li>
+        document.querySelector('.language').appendChild(li) // Finds the element with class language and adds our newly created li inside it.
+    }
+    addOptiLanguage('golang')
+
+
+
+    //Edit
+    const secondLang = document.querySelector("li:nth-child(2)")
+    //console.log(secondLang);
+    secondLang.innerHTML = "Mojo"
+     const newli = document.createElement('li')
+     newli.textContent = "Mojo"
+     secondLang.replaceWith(newli)
+
+     //edit
+     const firstLang = document.querySelector("li:first-child")
+     firstLang.outerHTML = '<li>TypeScript</li>'
+
+     //remove
+     const lastLang = document.querySelector('li:last-child')
+     lastLang.remove()
+    
+</script>
+</html>
